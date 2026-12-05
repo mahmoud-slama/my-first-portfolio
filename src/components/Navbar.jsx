@@ -26,7 +26,7 @@ const Navbar = () => {
           <span className="brand-mark">MS</span>
           <span className="brand-copy">
             <strong>Mahmoud Slama</strong>
-            <small>Software Engineer</small>
+            <small>Ingénieur Logiciel Fullstack</small>
           </span>
         </a>
 

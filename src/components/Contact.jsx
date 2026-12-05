@@ -26,11 +26,11 @@ const Contact = () => (
       </div>
 
       <div className="footer-line">
-        <div className="footer-brand"><span className="brand-mark brand-mark--light">MS</span><span>Mahmoud Slama<br /><small>Tech Lead & Software Engineer</small></span></div>
+        <div className="footer-brand"><span className="brand-mark brand-mark--light">MS</span><span>Mahmoud Slama<br /><small>Ingénieur Logiciel Fullstack · DevWise</small></span></div>
         <div className="footer-links">
           <a href="https://www.linkedin.com/in/slama-mahmoud-789799251/" target="_blank" rel="noreferrer"><FiLinkedin /> LinkedIn</a>
           <a href="https://github.com/mahmoud-slama" target="_blank" rel="noreferrer"><FiGithub /> GitHub</a>
-          <a href="/cv-mahmoud-slama.pdf" target="_blank" rel="noreferrer"><FiDownload /> CV</a>
+          <a href={`${process.env.PUBLIC_URL}/cv-mahmoud-slama.pdf`} target="_blank" rel="noreferrer"><FiDownload /> CV</a>
         </div>
         <a className="back-to-top" href="#home" aria-label="Retour en haut"><FiArrowUp /></a>
       </div>

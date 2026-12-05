@@ -1,45 +1,58 @@
-import { FiCloud, FiCode, FiDatabase, FiGitBranch, FiServer } from 'react-icons/fi';
+import { FiCloud, FiCode, FiCpu, FiDatabase, FiGitBranch, FiServer } from 'react-icons/fi';
 
 const experiences = [
   {
     period: 'Août 2025 — Aujourd’hui',
-    company: 'Devwise',
-    role: 'Chef de Projet Technique / Ingénieur Logiciel',
-    text: 'Pilotage technique de Speedline, coordination d’une équipe multidisciplinaire, architecture microservices, suivi des livraisons et développement de fonctionnalités temps réel.',
+    company: 'DevWise',
+    role: 'Ingénieur Logiciel Fullstack – Chef de Projet Technique',
+    text: 'SpeedLine (microservices, temps réel, Docker / Kubernetes), ExamBuilder (génération d’examens par RAG, import PDF) et Helpify (modules Nexus, sprints, démonstrations client). Architecture, développement, déploiement et relation client jusqu’à la recette.',
     current: true,
   },
   {
     period: 'Fév. 2025 — Mai 2025',
-    company: 'Devwise',
-    role: 'Projet de fin d’études',
-    text: 'Conception et déploiement d’une plateforme associative avec paiement, messagerie, dashboards et chaîne CI/CD sur AWS.',
+    company: 'DevWise',
+    role: 'Stage de fin d’études (PFE)',
+    text: 'Première version d’une application de gestion d’associations (Angular, Spring Boot, MySQL), base du produit Helpify. Paiement en ligne, messagerie instantanée, tableaux de bord, CI/CD GitLab, Docker, Kubernetes et déploiement AWS.',
   },
   {
     period: 'Juin 2024 — Août 2024',
-    company: 'Dotcom',
+    company: 'DOTCOM',
     role: 'Stage d’ingénieur',
-    text: 'Application de gestion d’événements, tableaux de bord temps réel, authentification multi-rôles et gestion des inscriptions.',
+    text: 'Application de gestion d’événements (Node.js, Express, PostgreSQL, Angular) avec tableaux de bord, authentification par rôles et gestion des ateliers, forfaits et inscriptions.',
+  },
+  {
+    period: 'Oct. 2024 — Janv. 2025',
+    company: 'Projet',
+    role: 'Easy-Recruit – Application de recrutement',
+    text: 'Tri automatique des CV à l’aide d’un modèle d’IA et planification des entretiens en fonction des résultats.',
+  },
+  {
+    period: 'Sept. 2023 — Janv. 2024',
+    company: 'Projet',
+    role: 'Credit App – Achat à crédit',
+    text: 'React.js, Spring Boot et MySQL : authentification par rôles, gestion des clients, des transactions et des échéances.',
   },
   {
     period: 'Juil. 2023 — Août 2023',
-    company: 'Devwise',
+    company: 'DevWise',
     role: 'Stage d’initiation',
-    text: 'Développement et optimisation d’une application de gestion de bâtiments avec Spring Boot, Angular et MySQL.',
+    text: 'Application de gestion de bâtiments avec Spring Boot, Angular et MySQL : développement des modules métier.',
   },
 ];
 
 const education = [
-  { school: 'ENISo', degree: 'Diplôme National d’Ingénieur en Informatique Appliquée', period: '2022 — 2025' },
-  { school: 'IPEIN', degree: 'Cycle préparatoire aux études d’ingénieur', period: '2020 — 2022' },
-  { school: 'Lycée Mahmoud El Messadi', degree: 'Baccalauréat', period: '2020' },
+  { school: 'ENISo', degree: 'Diplôme National d’Ingénieur en Informatique Appliquée · Sousse', period: 'Sept. 2022 — Juin 2025' },
+  { school: 'IPEIN', degree: 'Cycle préparatoire, admission au concours national d’entrée aux cycles d’ingénieur · Nabeul', period: '2020 — 2022' },
+  { school: 'Langues', degree: 'Arabe : langue maternelle · Français : courant · Anglais : professionnel', period: '' },
 ];
 
 const expertise = [
-  { icon: <FiCode />, title: 'Frontend', items: ['Angular', 'React', 'TypeScript', 'JavaScript', 'HTML / CSS'] },
-  { icon: <FiServer />, title: 'Backend', items: ['Spring Boot', 'Node.js', 'Express.js', 'API REST', 'Microservices'] },
-  { icon: <FiDatabase />, title: 'Data', items: ['PostgreSQL', 'MySQL', 'MongoDB', 'Modélisation', 'Performance'] },
-  { icon: <FiCloud />, title: 'Cloud & DevOps', items: ['Docker', 'Kubernetes', 'GitLab CI/CD', 'AWS · GCP · OVH', 'Observabilité'] },
-  { icon: <FiGitBranch />, title: 'Leadership', items: ['Planning', 'Découpage des tâches', 'Suivi d’avancement', 'Code review', 'Agile / Scrum'] },
+  { icon: <FiCode />, title: 'Langages & Frontend', items: ['Java', 'TypeScript / JavaScript', 'Python, SQL', 'Angular, React', 'HTML / CSS'] },
+  { icon: <FiServer />, title: 'Backend & Architecture', items: ['Spring Boot', 'Node.js / Express.js', 'API REST, OAuth2', 'Microservices, modulaire', 'API Gateway, temps réel'] },
+  { icon: <FiCpu />, title: 'IA', items: ['RAG', 'Intégration de LLM', 'Traitement de documents PDF'] },
+  { icon: <FiDatabase />, title: 'Bases de données', items: ['PostgreSQL', 'MySQL', 'MongoDB'] },
+  { icon: <FiCloud />, title: 'DevOps & Cloud', items: ['Docker, Docker Compose', 'Kubernetes', 'GitLab CI/CD', 'Nginx, Maven / Nexus', 'AWS, GCP, OVH'] },
+  { icon: <FiGitBranch />, title: 'Gestion de projet', items: ['Scrum', 'GitLab, Confluence', 'Recueil du besoin', 'Suivi client, recette'] },
 ];
 
 const Skills = () => (
@@ -48,13 +61,13 @@ const Skills = () => (
       <div className="container experience-layout">
         <div className="experience-sticky">
           <span className="section-index">03 / Parcours</span>
-          <h2>Construire,<br />apprendre,<br /><em>prendre le lead.</em></h2>
-          <p>Un parcours progressif, de l’ingénierie logicielle au pilotage de produits numériques.</p>
+          <h2>Construire,<br />livrer,<br /><em>accompagner.</em></h2>
+          <p>Des stages aux produits en production chez DevWise.</p>
           <div className="education-list">
             <span className="education-label">Formation</span>
             {education.map((item) => (
               <article key={item.school}>
-                <div><strong>{item.school}</strong><small>{item.period}</small></div>
+                <div><strong>{item.school}</strong>{item.period && <small>{item.period}</small>}</div>
                 <p>{item.degree}</p>
               </article>
             ))}
@@ -84,7 +97,7 @@ const Skills = () => (
       <div className="container">
         <div className="section-heading section-heading--split expertise-heading">
           <div><span className="section-index">04 / Expertise</span><h2>Une stack au service du produit.</h2></div>
-          <p>Je choisis les outils selon le problème à résoudre, avec une priorité constante : qualité, maintenabilité et vitesse de livraison.</p>
+          <p>Java / Spring Boot et Angular au quotidien, avec de l’IA, du DevOps et de la gestion de projet.</p>
         </div>
 
         <div className="expertise-grid">

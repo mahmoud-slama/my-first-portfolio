@@ -1,20 +1,20 @@
 import { FiCheck, FiCode, FiLayers, FiUsers } from 'react-icons/fi';
 
 const pillars = [
-  { number: '01', icon: <FiUsers />, title: 'Piloter', text: 'Planifier les sprints, répartir les tâches et rendre l’avancement visible pour toute l’équipe.' },
-  { number: '02', icon: <FiLayers />, title: 'Concevoir', text: 'Transformer les enjeux métier en architectures modulaires, maintenables et scalables.' },
-  { number: '03', icon: <FiCode />, title: 'Livrer', text: 'Développer les fonctionnalités critiques, garantir la qualité et automatiser le déploiement.' },
+  { number: '01', icon: <FiUsers />, title: 'Cadrer', text: 'Recueillir le besoin, valider les maquettes, rédiger et estimer les user stories, puis organiser les sprints.' },
+  { number: '02', icon: <FiLayers />, title: 'Concevoir', text: 'Architectures microservices et modulaires, API Gateway, temps réel, modules réutilisables publiés sur Nexus.' },
+  { number: '03', icon: <FiCode />, title: 'Livrer', text: 'Développer, tester et déployer avec Docker, Kubernetes et GitLab CI/CD, puis suivre les retours client.' },
 ];
 
 const About = () => (
   <section id="about" className="section section--light">
     <div className="container">
       <div className="section-heading section-heading--split">
-        <div><span className="section-index">01 / À propos</span><h2>Du code à la coordination.</h2></div>
+        <div><span className="section-index">01 / À propos</span><h2>Du besoin client à la production.</h2></div>
         <div className="section-intro">
-          <p>Mon rôle ne s’arrête pas à développer. Je crée le cadre qui permet à une équipe de construire vite, proprement et dans la bonne direction.</p>
-          <p>Spécialisé en développement full-stack et DevOps, j’interviens sur des produits à forte contrainte métier : livraison à la demande, plateformes éducatives et systèmes de gestion.</p>
-          <div className="proof-line"><FiCheck /> Architecture · Exécution · Livraison</div>
+          <p>Chez DevWise, je suis responsable technique de plusieurs produits en production : je participe à la conception de l’architecture, je développe les fonctionnalités clés et je suis l’interlocuteur des clients, du recueil du besoin jusqu’à la recette.</p>
+          <p>Je travaille principalement avec Java / Spring Boot et Angular, et j’ai intégré des fonctionnalités d’IA dans un produit EdTech (génération d’examens, import de documents). Je souhaite rejoindre une mission qui combine développement fullstack, architecture logicielle et IA.</p>
+          <div className="proof-line"><FiCheck /> Fullstack · Architecture · IA</div>
         </div>
       </div>
 

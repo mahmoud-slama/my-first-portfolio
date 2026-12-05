@@ -27,7 +27,7 @@ const projects = [
     domain: 'speedlineapp.tn',
     category: 'Livraison à la demande · Produit en ligne',
     description: 'Un écosystème complet qui connecte clients, livreurs, partenaires et équipe opérationnelle en temps réel.',
-    scope: ['Admin & Partner panels', 'Apps Client & Livreur', 'Commandes et suivi temps réel', 'Architecture microservices'],
+    scope: ['Back-office admin, espace partenaire, apps client et livreur', 'Architecture microservices', 'Commandes, suivi livreurs et notifications en temps réel', 'Déploiement Docker et Kubernetes, tests'],
     stack: ['Angular', 'Spring Boot', 'PostgreSQL', 'Docker', 'Kubernetes'],
     featured: true,
   },
@@ -37,9 +37,9 @@ const projects = [
     url: 'https://exambuilder.tn',
     domain: 'exambuilder.tn',
     category: 'EdTech · Plateforme éducative',
-    description: 'Une expérience numérique dédiée à la création d’examens et à l’accès à une bibliothèque d’exercices en Tunisie.',
-    scope: ['Cadrage fonctionnel', 'Planification des livraisons', 'Développement full-stack'],
-    stack: ['Web app', 'API REST', 'Cloud'],
+    description: 'Plateforme en production utilisée par des enseignants du primaire en Tunisie pour créer des examens, avec génération assistée par IA.',
+    scope: ['Génération d’examens par approche RAG', 'Import d’examens PDF en exercices en ligne', 'Docker Compose, GitLab CI, staging et production, OAuth2 Google', 'Coordination de l’équipe et roadmap'],
+    stack: ['Angular', 'Spring Boot', 'MongoDB', 'Nginx', 'RAG'],
   },
   {
     name: 'Helpify',
@@ -47,9 +47,9 @@ const projects = [
     url: 'https://helpify.tn',
     domain: 'helpify.tn',
     category: 'Impact social · Gestion associative',
-    description: 'Une plateforme centralisée pour gérer donateurs, bénéficiaires, familles, dons et échanges au sein d’associations.',
-    scope: ['Paiement en ligne', 'Messagerie instantanée', 'Tableaux de bord', 'Pipeline CI/CD'],
-    stack: ['Angular', 'Spring Boot', 'MySQL', 'GitLab CI/CD'],
+    description: 'Plateforme déployée chez plusieurs associations, en abonnement ou sur mesure. Née de mon projet de fin d’études.',
+    scope: ['Refonte : microservices regroupés en modules publiés sur Nexus', 'Une application configurable par client', 'Cahier des charges, maquettes, user stories GitLab', 'Sprints et démonstrations client'],
+    stack: ['Angular', 'Spring Boot', 'MySQL', 'Maven', 'Nexus'],
   },
 ];
 
@@ -60,7 +60,7 @@ const ProjectCard = ({ project, index }) => (
       <div className="project-meta"><span>0{index + 1}</span><span>{project.category}</span></div>
       <h3>{project.name}</h3>
       <p>{project.description}</p>
-      <div className="role-badge">Mon rôle · Tech Lead & Développeur</div>
+      <div className="role-badge">Mon rôle · Chef de projet technique & développeur</div>
       <ul className="project-scope">{project.scope.map((item) => <li key={item}>{item}</li>)}</ul>
       <div className="stack-list">{project.stack.map((item) => <span key={item}>{item}</span>)}</div>
       <a className="project-link" href={project.url} target="_blank" rel="noreferrer">
@@ -75,8 +75,8 @@ const Work = () => (
     <div className="container">
       <div className="section-heading projects-heading">
         <span className="section-index">02 / Projets sélectionnés</span>
-        <h2>Des produits réels.<br /><em>Un impact mesurable.</em></h2>
-        <p>De l’idée à la production, je pilote l’avancement tout en restant impliqué dans le développement.</p>
+        <h2>Des produits réels.<br /><em>En production.</em></h2>
+        <p>Responsable technique de chaque produit : architecture, développement, déploiement et relation client.</p>
       </div>
       <div className="projects-grid">
         {projects.map((project, index) => <ProjectCard key={project.name} project={project} index={index} />)}

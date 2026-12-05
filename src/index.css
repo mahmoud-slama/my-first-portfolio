@@ -245,9 +245,11 @@ button, input, textarea { font: inherit; }
 .timeline-content p { margin: 0; color: #606a66; font-size: 13px; line-height: 1.75; }
 .expertise-heading { align-items: end; }
 .expertise-heading > p { max-width: 470px; margin: 0 0 8px; color: var(--muted); font-size: 15px; line-height: 1.7; }
-.expertise-grid { display: grid; grid-template-columns: repeat(5, 1fr); margin-top: 80px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.expertise-card { min-height: 370px; padding: 27px; border-right: 1px solid var(--line); transition: color 200ms ease, background 200ms ease; }
-.expertise-card:first-child { padding-left: 0; }
+.expertise-grid { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 80px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.expertise-card { min-height: 280px; border-bottom: 1px solid var(--line); padding: 27px; border-right: 1px solid var(--line); transition: color 200ms ease, background 200ms ease; }
+.expertise-card:nth-child(3n+1) { padding-left: 0; }
+.expertise-card:nth-child(3n) { border-right: 0; }
+.expertise-card:nth-last-child(-n+3) { border-bottom: 0; }
 .expertise-card:last-child { border-right: 0; }
 .expertise-card:hover { color: var(--white); background: var(--ink); }
 .expertise-icon { width: 42px; height: 42px; display: grid; place-items: center; color: var(--ink); background: var(--lime); border-radius: 50%; font-size: 18px; }

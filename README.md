@@ -1,6 +1,6 @@
 # Portfolio - Mahmoud Slama
 
-Portfolio professionnel de Mahmoud Slama, Tech Lead et ingénieur logiciel full-stack spécialisé en architecture web, DevOps et pilotage de produits numériques.
+Portfolio professionnel de Mahmoud Slama, ingénieur logiciel fullstack (Java / Spring Boot, Angular), chef de projet technique chez DevWise.
 
 ## Projets présentés
 
